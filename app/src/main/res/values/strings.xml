@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FF Injector</string>
+    <string name="tap_desc">overlay crosshair + fire assist for non-rooted devices</string>
+</resources>
